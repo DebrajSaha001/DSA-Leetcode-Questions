@@ -1,12 +1,5 @@
 class Solution {
     public int arrangeCoins(int n) {
-        int row = 1;
-
-        while (n >= row) {
-            n -= row;
-            row++;
-        }
-
-        return row - 1;
+        return (int) ((Math.sqrt(1 + 8L * n) - 1) / 2);
     }
 }
